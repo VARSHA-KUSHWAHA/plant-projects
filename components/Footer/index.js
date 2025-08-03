@@ -35,11 +35,11 @@ const Footer = () => {
           </li>
           <li className="flex items-center gap-2">
             <IoMdMail className="text-black" />
-            masoomyadav0901@gmail.com
+            kushwahavarsha15@gmail.com
           </li>
           <li className="flex items-center gap-2">
             <IoMdCall className="text-black" />
-            +91 8878588221
+            +91 7024947273
           </li>
         </ul>
         {/* Social Icons */}
